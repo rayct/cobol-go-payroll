@@ -1,0 +1,70 @@
+# ========================
+# Go (.golang) ignore rules
+# ========================
+
+# Binaries
+/bin/
+/build/
+/out/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build cache
+*.test
+*.prof
+*.exe
+*.out
+*.a
+
+# Go modules
+go.sum
+/vendor/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# ========================
+# COBOL ignore rules
+# ========================
+
+# Compiled programs
+*.obj
+*.lst
+*.cblg
+*.cobolobj
+*.gnt
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.log
+
+# Output files
+*.csv
+*.txt
+*.out
+*.prn
+
+# IDE/editor files for COBOL
+*.jcf
+*.jcw
+*.cw
+*.swp
+
+# ========================
+# General ignore
+# ========================
+*.log
+*.tmp
+*.bak
